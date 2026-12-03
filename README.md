@@ -19,7 +19,7 @@ Supplementary videos and field photographs for the paper:
 The page is served with GitHub Pages from the repository root:
 
 ```
-https://xuxi1029.github.io/auv-supplement/
+https://tsinghua-xuxi.github.io/auv-supplement/
 ```
 
 ## Local preview

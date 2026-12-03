@@ -1,0 +1,10 @@
+{
+  "name": "auv-supplement",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Supplementary videos and figures for the AUV predefined-time sliding mode control paper",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  }
+}

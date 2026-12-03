@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Supplementary Material — Neural Network-Based Predefined-Time Sliding Mode Control for Underactuated AUV Trajectory Tracking</title>
+<meta name="description" content="Supplementary videos and field photographs for the paper: Neural Network-Based Predefined-Time Sliding Mode Control for Underactuated AUV Trajectory Tracking: Theory and Experiments.">
+<style>
+  :root{
+    --ink:#14181d;
+    --ink-soft:#4b5560;
+    --ink-faint:#7b8794;
+    --accent:#123b6b;
+    --line:#e3e0d9;
+    --paper:#ffffff;
+    --bg:#f7f6f3;
+    --radius:14px;
+    --maxw:960px;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--ink);
+    font-family:"Segoe UI",-apple-system,BlinkMacSystemFont,Roboto,"Helvetica Neue",Arial,"PingFang SC","Microsoft YaHei",sans-serif;
+    font-size:16px;
+    line-height:1.65;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:var(--maxw);margin:0 auto;padding:0 24px 96px}
+
+  /* ---------- header ---------- */
+  header{
+    padding:72px 0 40px;
+    border-bottom:1px solid var(--line);
+    margin-bottom:56px;
+  }
+  .kicker{
+    display:inline-block;
+    font-size:11.5px;
+    letter-spacing:.18em;
+    text-transform:uppercase;
+    color:var(--accent);
+    font-weight:700;
+    margin-bottom:22px;
+    padding:6px 11px;
+    border:1px solid rgba(18,59,107,.24);
+    border-radius:999px;
+    background:#fff;
+  }
+  h1{
+    font-family:Georgia,"Times New Roman",serif;
+    font-weight:600;
+    font-size:clamp(23px,3.1vw,34px);
+    line-height:1.32;
+    letter-spacing:-.01em;
+    margin:0 0 22px;
+    color:#101418;
+  }
+  .note{
+    margin:0;
+    max-width:74ch;
+    color:var(--ink-soft);
+    font-size:15.5px;
+    line-height:1.75;
+    padding-left:16px;
+    border-left:2px solid var(--line);
+  }
+  .note em{font-style:italic;color:#3d4854}
+
+  /* ---------- items ---------- */
+  .item{
+    margin:0 0 56px;
+    background:var(--paper);
+    border:1px solid var(--line);
+    border-radius:var(--radius);
+    overflow:hidden;
+    box-shadow:0 1px 2px rgba(20,24,29,.04);
+    transition:box-shadow .25s ease, transform .25s ease;
+  }
+  .item:hover{
+    box-shadow:0 10px 28px -12px rgba(20,24,29,.18);
+  }
+  .media{
+    background:#0d1116;
+    line-height:0;
+    position:relative;
+  }
+  .media video, .media img{
+    display:block;
+    width:100%;
+    height:auto;
+  }
+  .media img{cursor:zoom-in}
+  .caption{
+    margin:0;
+    padding:20px 26px 24px;
+    font-size:15px;
+    color:var(--ink-soft);
+    line-height:1.7;
+  }
+  .caption .label{
+    display:inline;
+    font-weight:700;
+    color:var(--accent);
+    letter-spacing:.01em;
+  }
+  .caption .label::after{
+    content:":";
+    color:var(--ink-faint);
+    font-weight:400;
+    margin-right:.4em;
+  }
+  .caption .meta{
+    display:block;
+    margin-top:7px;
+    font-size:13px;
+    color:var(--ink-faint);
+    letter-spacing:.01em;
+  }
+
+  /* ---------- footer ---------- */
+  footer{
+    margin-top:24px;
+    padding-top:26px;
+    border-top:1px solid var(--line);
+    font-size:13px;
+    color:var(--ink-faint);
+    display:flex;
+    flex-wrap:wrap;
+    gap:8px 20px;
+    justify-content:space-between;
+  }
+
+  /* ---------- lightbox ---------- */
+  .lightbox{
+    position:fixed;
+    inset:0;
+    background:rgba(12,15,19,.92);
+    display:none;
+    align-items:center;
+    justify-content:center;
+    padding:28px;
+    z-index:99;
+    cursor:zoom-out;
+  }
+  .lightbox.open{display:flex}
+  .lightbox img{
+    max-width:100%;
+    max-height:100%;
+    border-radius:6px;
+    box-shadow:0 30px 80px rgba(0,0,0,.5);
+  }
+
+  @media (max-width:640px){
+    .wrap{padding:0 16px 72px}
+    header{padding:48px 0 32px;margin-bottom:40px}
+    .caption{padding:16px 18px 20px;font-size:14.5px}
+    .item{margin-bottom:36px;border-radius:12px}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <span class="kicker">Supplementary Material</span>
+    <h1>Neural Network-Based Predefined-Time Sliding Mode Control for Underactuated AUV Trajectory Tracking: Theory and Experiments</h1>
+    <p class="note">These videos and graphs serve as supplementary material for my recently submitted paper entitled <em>“Neural Network-Based Predefined-Time Sliding Mode Control for Underactuated AUV Trajectory Tracking: Theory and Experiments.”</em></p>
+  </header>
+
+  <main>
+
+    <figure class="item">
+      <div class="media">
+        <video id="v1" controls playsinline preload="metadata"
+               poster="assets/poster1.jpg"
+               src="assets/video1.mp4"></video>
+      </div>
+      <figcaption class="caption">
+        <span class="label">Video 1</span>Straight-line tracking of IC 1 case in the section 5.1 of the paper (t&lt;107&nbsp;s).
+        <span class="meta">Drone view · 1440 × 810 · 1 min 48 s</span>
+      </figcaption>
+    </figure>
+
+    <figure class="item">
+      <div class="media">
+        <video id="v2" controls playsinline preload="metadata"
+               poster="assets/poster2.jpg"
+               src="assets/video2.mp4"></video>
+      </div>
+      <figcaption class="caption">
+        <span class="label">Video 2</span>Comparative tracking in the section 5.2 of the paper (t&lt;112&nbsp;s).
+        <span class="meta">Drone view · 1080 × 810 · 1 min 52 s</span>
+      </figcaption>
+    </figure>
+
+    <figure class="item">
+      <div class="media">
+        <video id="v3" controls playsinline preload="metadata"
+               poster="assets/poster3.jpg"
+               src="assets/video3.mp4"></video>
+      </div>
+      <figcaption class="caption">
+        <span class="label">Video 3</span>Zoomed-in view of the TS_150 AUV during the lake trials.
+        <span class="meta">Drone view · 1920 × 1080 · 11 s</span>
+      </figcaption>
+    </figure>
+
+    <figure class="item">
+      <div class="media">
+        <img src="assets/image1.jpg" alt="Shore-based equipment: dock, AUV hoist, control room and emergency boat" loading="lazy" width="1800" height="1054">
+      </div>
+      <figcaption class="caption">
+        <span class="label">Image 1</span>Shore-based equipment.
+      </figcaption>
+    </figure>
+
+    <figure class="item">
+      <div class="media">
+        <img src="assets/image2.jpg" alt="Control room equipment: controller, host PC and DJI mini3 pro" loading="lazy" width="1800" height="1321">
+      </div>
+      <figcaption class="caption">
+        <span class="label">Image 2</span>Control room equipment.
+      </figcaption>
+    </figure>
+
+  </main>
+
+  <footer>
+    <span>Supplementary material · lake trials of the TS_150 AUV</span>
+    <span>Click any video to play · click an image to enlarge</span>
+  </footer>
+</div>
+
+<div class="lightbox" id="lightbox"><img id="lightbox-img" alt=""></div>
+
+<script>
+  // only one video plays at a time
+  var videos = Array.prototype.slice.call(document.querySelectorAll('video'));
+  videos.forEach(function (v) {
+    v.addEventListener('play', function () {
+      videos.forEach(function (other) { if (other !== v) other.pause(); });
+    });
+  });
+
+  // image lightbox
+  var box = document.getElementById('lightbox');
+  var big = document.getElementById('lightbox-img');
+  document.querySelectorAll('.media img').forEach(function (img) {
+    img.addEventListener('click', function () {
+      big.src = img.currentSrc || img.src;
+      box.classList.add('open');
+    });
+  });
+  box.addEventListener('click', function () { box.classList.remove('open'); });
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape') box.classList.remove('open');
+  });
+</script>
+</body>
+</html>

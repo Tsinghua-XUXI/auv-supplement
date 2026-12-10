@@ -1,6 +1,6 @@
 # Supplementary Material
 
-Supplementary videos and field photographs for the paper:
+Supplementary video for the paper:
 
 **Neural Network-Based Predefined-Time Sliding Mode Control for Underactuated AUV Trajectory Tracking: Theory and Experiments**
 
@@ -9,8 +9,6 @@ Supplementary videos and field photographs for the paper:
 | Item | Description | File |
 |---|---|---|
 | Video 1 | Supplementary experimental video: Experiment 1 (straight-line trajectory tracking for the IC condition), Experiment 2 (staircase trajectory tracking with the proposed NNAPTSMC-PTDO and its comparative tracking results), and the display of experimental equipment | `assets/video1.mp4` |
-| Image 1 | Shore-based equipment | `assets/image1.jpg` |
-| Image 2 | Control room equipment | `assets/image2.jpg` |
 
 ## Online version
 
@@ -24,7 +22,7 @@ https://tsinghua-xuxi.github.io/auv-supplement/
 
 ```bash
 python3 -m http.server 8000
-# or, with HTTP Range support (recommended for seeking in the videos):
+# or, with HTTP Range support (recommended for seeking in the video):
 node server.js
 ```
 

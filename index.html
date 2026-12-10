@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Supplementary Material — Neural Network-Based Predefined-Time Sliding Mode Control for Underactuated AUV Trajectory Tracking</title>
-<meta name="description" content="Supplementary videos and field photographs for the paper: Neural Network-Based Predefined-Time Sliding Mode Control for Underactuated AUV Trajectory Tracking: Theory and Experiments.">
+<meta name="description" content="Supplementary video for the paper: Neural Network-Based Predefined-Time Sliding Mode Control for Underactuated AUV Trajectory Tracking: Theory and Experiments.">
 <style>
   :root{
     --ink:#14181d;
@@ -87,12 +87,11 @@
     line-height:0;
     position:relative;
   }
-  .media video, .media img{
+  .media video{
     display:block;
     width:100%;
     height:auto;
   }
-  .media img{cursor:zoom-in}
   .caption{
     margin:0;
     padding:20px 26px 24px;
@@ -133,26 +132,6 @@
     justify-content:space-between;
   }
 
-  /* ---------- lightbox ---------- */
-  .lightbox{
-    position:fixed;
-    inset:0;
-    background:rgba(12,15,19,.92);
-    display:none;
-    align-items:center;
-    justify-content:center;
-    padding:28px;
-    z-index:99;
-    cursor:zoom-out;
-  }
-  .lightbox.open{display:flex}
-  .lightbox img{
-    max-width:100%;
-    max-height:100%;
-    border-radius:6px;
-    box-shadow:0 30px 80px rgba(0,0,0,.5);
-  }
-
   @media (max-width:640px){
     .wrap{padding:0 16px 72px}
     header{padding:48px 0 32px;margin-bottom:40px}
@@ -184,56 +163,13 @@
       </figcaption>
     </figure>
 
-    <figure class="item">
-      <div class="media">
-        <img src="assets/image1.jpg" alt="Shore-based equipment: dock, AUV hoist, control room and emergency boat" loading="lazy" width="1800" height="1054">
-      </div>
-      <figcaption class="caption">
-        <span class="label">Image 1</span>Shore-based equipment.
-      </figcaption>
-    </figure>
-
-    <figure class="item">
-      <div class="media">
-        <img src="assets/image2.jpg" alt="Control room equipment: controller, host PC and DJI mini3 pro" loading="lazy" width="1800" height="1321">
-      </div>
-      <figcaption class="caption">
-        <span class="label">Image 2</span>Control room equipment.
-      </figcaption>
-    </figure>
-
   </main>
 
   <footer>
     <span>Supplementary material · lake trials of the TS_150 AUV</span>
-    <span>Click the video to play · click an image to enlarge</span>
+    <span>Click the video to play; drag the progress bar to seek</span>
   </footer>
 </div>
 
-<div class="lightbox" id="lightbox"><img id="lightbox-img" alt=""></div>
-
-<script>
-  // only one video plays at a time
-  var videos = Array.prototype.slice.call(document.querySelectorAll('video'));
-  videos.forEach(function (v) {
-    v.addEventListener('play', function () {
-      videos.forEach(function (other) { if (other !== v) other.pause(); });
-    });
-  });
-
-  // image lightbox
-  var box = document.getElementById('lightbox');
-  var big = document.getElementById('lightbox-img');
-  document.querySelectorAll('.media img').forEach(function (img) {
-    img.addEventListener('click', function () {
-      big.src = img.currentSrc || img.src;
-      box.classList.add('open');
-    });
-  });
-  box.addEventListener('click', function () { box.classList.remove('open'); });
-  document.addEventListener('keydown', function (e) {
-    if (e.key === 'Escape') box.classList.remove('open');
-  });
-</script>
 </body>
 </html>

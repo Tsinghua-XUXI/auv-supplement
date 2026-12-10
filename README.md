@@ -8,7 +8,7 @@ Supplementary video for the paper:
 
 | Item | Description | File |
 |---|---|---|
-| Video 1 | Supplementary experimental video: Experiment 1 (straight-line trajectory tracking for the IC condition), Experiment 2 (staircase trajectory tracking with the proposed NNAPTSMC-PTDO and its comparative tracking results), and the display of experimental equipment | `assets/video1.mp4` |
+| Video 1 | Supplementary experimental video: Experiment 1 (straight-line trajectory tracking for the IC condition), Experiment 2 (staircase trajectory tracking with the proposed NNAPTSMC-PTDO) and Experiment 3 (comparative tracking results), and the display of experimental equipment | `assets/video1.mp4` |
 
 ## Online version
 
@@ -34,6 +34,6 @@ partial content natively. The Node.js/Python server is **not** used by GitHub Pa
 
 ## Notes
 
-* The video was re-encoded from the original 1920 × 1440 (4:3) footage to H.264
+* The video was re-encoded from the original 2880 × 2160 (4:3) footage to H.264
   1440 × 1080 without audio, so it can be streamed in a browser.
-* Total size of the served assets is about 5 MB.
+* Total size of the served assets is about 4 MB.

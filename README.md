@@ -8,9 +8,7 @@ Supplementary videos and field photographs for the paper:
 
 | Item | Description | File |
 |---|---|---|
-| Video 1 | Straight-line tracking of IC 1 case in the section 5.1 of the paper (t < 107 s) | `assets/video1.mp4` |
-| Video 2 | Comparative tracking in the section 5.2 of the paper (t < 112 s) | `assets/video2.mp4` |
-| Video 3 | Zoomed-in view of the TS_150 AUV during the lake trials | `assets/video3.mp4` |
+| Video 1 | Supplementary experimental video: Experiment 1 (straight-line trajectory tracking for the IC condition), Experiment 2 (staircase trajectory tracking with the proposed NNAPTSMC-PTDO and its comparative tracking results), and the display of experimental equipment | `assets/video1.mp4` |
 | Image 1 | Shore-based equipment | `assets/image1.jpg` |
 | Image 2 | Control room equipment | `assets/image2.jpg` |
 
@@ -38,6 +36,6 @@ partial content natively. The Node.js/Python server is **not** used by GitHub Pa
 
 ## Notes
 
-* Videos were re-encoded from the original 4K / 50–60 fps drone footage to H.264
-  1080p (Video 1: 1440 × 810) without audio, so they can be streamed in a browser.
-* Total repository size is about 27 MB.
+* The video was re-encoded from the original 1920 × 1440 (4:3) footage to H.264
+  1440 × 1080 without audio, so it can be streamed in a browser.
+* Total size of the served assets is about 5 MB.

@@ -8,7 +8,7 @@ Supplementary video for the paper:
 
 | Item | Description | File |
 |---|---|---|
-| Video 1 | Supplementary experimental video: Experiment 1 (straight-line trajectory tracking for the IC condition), Experiment 2 (staircase trajectory tracking with the proposed NNAPTSMC-PTDO) and Experiment 3 (comparative tracking results), and the display of experimental equipment | `assets/video1.mp4` |
+| Video 1 | Supplementary experimental video: Experiment 1 (straight-line trajectory tracking for the IC condition), Experiment 2 (staircase trajectory tracking with the proposed NNAPTSMC-PTDO and comparative tracking results), and the display of experimental equipment | `assets/video1.mp4` |
 
 ## Online version
 
